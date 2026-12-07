@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yafuz1160-web.github.io/KING-GAGA-Series-World/sitemap.xml
